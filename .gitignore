@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Node modules (if using any build tools)
+node_modules/
+package-lock.json
+
+# Local development
+.env.local

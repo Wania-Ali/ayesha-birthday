@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Ayesha ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- SCREEN 1: PASSWORD -->
+    <div id="screen1" class="screen">
+        <div class="password-container">
+            <div class="lock-icon">🔐</div>
+            <h1>A Special Gift For Ayesha</h1>
+            <p>🖤 Enter Password</p>
+            <input type="password" class="password-input" id="passwordInput" placeholder="Year?" autocomplete="off">
+            <button class="unlock-btn" onclick="checkPassword()">Unlock ❤️</button>
+            <div class="error-message" id="errorMessage"></div>
+        </div>
+    </div>
+
+    <!-- SCREEN 2: WELCOME -->
+    <div id="screen2" class="screen">
+        <div class="particles" id="particlesContainer"></div>
+        <div class="welcome-content">
+            <h1 class="welcome-title">Happy Birthday Ayesha 🎂</h1>
+            <div class="welcome-subtitle">✨ Wishing you all the happiness in the world ✨</div>
+        </div>
+    </div>
+
+    <!-- SCREEN 3: COUNTDOWN -->
+    <div id="screen3" class="screen">
+        <div class="countdown-header">
+            ❤️ Countdown to Your Special Day
+            <div class="countdown-date">1 September 2026</div>
+        </div>
+        <div class="countdown-timer">
+            <div class="timer-unit">
+                <div class="timer-number" id="days">128</div>
+                <div class="timer-label">Days</div>
+            </div>
+            <div class="heart-separator">❤️</div>
+            <div class="timer-unit">
+                <div class="timer-number" id="hours">08</div>
+                <div class="timer-label">Hours</div>
+            </div>
+            <div class="heart-separator">❤️</div>
+            <div class="timer-unit">
+                <div class="timer-number" id="minutes">23</div>
+                <div class="timer-label">Minutes</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 4: GALLERY -->
+    <div id="screen4" class="screen">
+        <h2 class="gallery-header">🖼️ Memory Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/gallery-1.jpg" alt="BMW" class="gallery-image">
+                <div class="gallery-label">BMW</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-2.jpg" alt="Roses" class="gallery-image">
+                <div class="gallery-label">Roses</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-3.jpg" alt="Teddy" class="gallery-image">
+                <div class="gallery-label">Teddy</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-4.jpg" alt="Cats" class="gallery-image">
+                <div class="gallery-label">Cats</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-5.jpg" alt="Piano" class="gallery-image">
+                <div class="gallery-label">Piano</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-6.jpg" alt="Swan" class="gallery-image">
+                <div class="gallery-label">Swan</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-7.jpg" alt="Books" class="gallery-image">
+                <div class="gallery-label">Books</div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery-8.jpg" alt="Black Aesthetic" class="gallery-image">
+                <div class="gallery-label">Black Aesthetic</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 5: MESSAGE -->
+    <div id="screen5" class="screen">
+        <div class="message-container">
+            <div class="message-header">💌 Dear Ayesha ❤️</div>
+            <div class="message-text">
+<strong>Happy Birthday!</strong>
+
+Cheers to another amazing trip around the sun.
+
+Happy Birthday to my favorite
+partner in crime!
+
+You bring so much joy and laughter into our lives.
+Your kindness, strength, and beautiful spirit 
+inspire everyone around you.
+
+Here's to celebrating YOU today and every day! 🎉
+
+Have an amazing year ahead ✨
+            </div>
+            <div class="message-footer">Made with ❤️ especially for you</div>
+        </div>
+    </div>
+
+    <!-- SCREEN 6: MUSIC & ENDING -->
+    <div id="screen6" class="screen">
+        <div class="music-section">
+            <div class="music-title">🎵 A Special Song For You</div>
+            <div class="music-player">
+                <audio controls>
+                    <source src="music/birthday-song.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+
+        <div class="ending-section">
+            <div class="ending-title">Made Especially For Ayesha ❤️</div>
+            <button class="forever-button" onclick="celebrateClick()">
+                Forever Friends ✨
+            </button>
+        </div>
+    </div>
+
+    <!-- NAVIGATION DOTS -->
+    <div class="navigation">
+        <div class="nav-btn active" onclick="goToScreen(0)"></div>
+        <div class="nav-btn" onclick="goToScreen(1)"></div>
+        <div class="nav-btn" onclick="goToScreen(2)"></div>
+        <div class="nav-btn" onclick="goToScreen(3)"></div>
+        <div class="nav-btn" onclick="goToScreen(4)"></div>
+        <div class="nav-btn" onclick="goToScreen(5)"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

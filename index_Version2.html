@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ayesha — Happy Birthday</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- LOADER -->
+  <div id="loader" class="overlay">
+    <div class="loader-box">
+      <div class="spinner"></div>
+      <div class="loading-text">Loading Ayesha's Surprise...</div>
+    </div>
+  </div>
+
+  <!-- PASSWORD LOCK -->
+  <div id="lockscreen" class="overlay">
+    <div class="lock-card glass">
+      <h2>Private Birthday Page</h2>
+      <p>Enter password to continue</p>
+      <input id="pwd" type="password" inputmode="numeric" maxlength="10" placeholder="Enter password" />
+      <button id="unlockBtn">Unlock</button>
+      <div id="lockMsg" class="muted"></div>
+      <small class="muted">Password: 2026</small>
+    </div>
+  </div>
+
+  <!-- FLOATING HEARTS CONTAINER -->
+  <div id="hearts"></div>
+
+  <!-- MAIN SITE -->
+  <main id="site" class="hidden">
+    <header class="site-header glass">
+      <div class="left">
+        <h1>Ayesha</h1>
+        <p class="muted">Friend Birthday — Partner in crime 🎉</p>
+      </div>
+      <div class="right">
+        <button id="musicToggle" class="btn">Play Music</button>
+      </div>
+    </header>
+
+    <section id="hero" class="glass hero">
+      <div class="hero-content">
+        <h2>Happy Birthday!</h2>
+        <p>Cheers to another amazing trip around the sun! — Happy Birthday to my favorite partner in crime!</p>
+        <div id="countdown" class="countdown">
+          <div><span id="days">00</span><small>Days</small></div>
+          <div><span id="hours">00</span><small>Hours</small></div>
+          <div><span id="mins">00</span><small>Minutes</small></div>
+          <div><span id="secs">00</span><small>Seconds</small></div>
+        </div>
+        <button id="revealBtn" class="btn primary">Reveal Surprise ❤️</button>
+      </div>
+      <div class="hero-photo glass">
+        <!-- HERO: image 1 (cats) -->
+        <img src="photos/photo1.jpg" alt="Ayesha hero (replace)" />
+      </div>
+    </section>
+
+    <section id="gallerySection" class="glass section">
+      <h3>Memories</h3>
+      <p class="muted">Aap ki bheji hui sab photos</p>
+      <div id="gallery" class="gallery">
+        <!-- Gallery order (place your uploaded images using these filenames) -->
+        <figure><img src="photos/photo1.jpg" alt="photo 1" loading="lazy"></figure>
+        <figure><img src="photos/photo2.jpg" alt="photo 2" loading="lazy"></figure>
+        <figure><img src="photos/photo3.jpg" alt="photo 3" loading="lazy"></figure>
+        <figure><img src="photos/photo4.jpg" alt="photo 4" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section id="birthdaySection" class="glass section">
+      <h3>Birthday Wishes</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>From Bestie</h4>
+          <p>Hey Ayesha! Love you loads. May your day be filled with laughter and cake.</p>
+        </div>
+        <div class="card">
+          <h4>Message</h4>
+          <p>Happy Birthday! Cheers to another amazing trip around the sun!</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="surpriseSection" class="glass section hidden">
+      <h3>Surprise ❤️</h3>
+      <div class="surprise">
+        <p class="big">We love you Ayesha — can't wait to celebrate! 🎂🎈</p>
+        <div class="confetti">🎉 🎉 🎉</div>
+      </div>
+    </section>
+
+    <footer class="site-footer glass">
+      <small class="muted">Made with love — Password protected</small>
+    </footer>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="hidden">
+    <button id="lbClose" class="close">✕</button>
+    <img id="lbImg" src="" alt="enlarged photo">
+  </div>
+
+  <!-- AUDIO (place Haseen.mp3 at assets/Haseen.mp3) -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/Haseen.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
